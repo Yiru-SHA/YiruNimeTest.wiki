@@ -1,3 +1,6 @@
 Welcome to the City's Instrument!
 
-<div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/629190955?h=4acabf3d69&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;" title="VIDEO 10seconds"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+Instrument:
+Shanghai, to me, is a city full of billboards, beating with ever-changing colors, which brings me to the question, what would these billboards sound like if they were perceived not by the eye but by the ear? This question also has to do with my curiosity about synesthetic experiences. Therefore, I also hope that performers can experience different sensory connections through simple interactions in work.
+
+I selected one of the pictures of Nanjing Road, a commercial street with the highest billboard density. Using a computer to analyze the color data and generate the corresponding tones, continuous music is generated as the mouse walks between the different colors.
