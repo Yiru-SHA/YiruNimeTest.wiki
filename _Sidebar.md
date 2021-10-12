@@ -1,1 +1,1 @@
-[first page](https://github.com/Yiru-SHA/YiruNimeTest/wiki/page-1)
+[page1](https://github.com/Yiru-SHA/YiruNimeTest/wiki/page-1)
